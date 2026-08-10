@@ -680,6 +680,13 @@ export default function App() {
           </button>
           <button
             type="button"
+            className="cart-drawer__back"
+            onClick={closeCart}
+          >
+            BACK TO SHOPPING
+          </button>
+          <button
+            type="button"
             className="cart-drawer__checkout"
             disabled={!checkoutReady || !inCart}
             onClick={finalCheckout}

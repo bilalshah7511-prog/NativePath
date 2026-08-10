@@ -23,7 +23,7 @@ function cloneAnimation(data) {
 /**
  * Timing (slightly slower than check (1).mov — client request):
  * - Logo drop ~1.7s
- * - BG fade ~1.65s → #004175
+ * - BG fade ~1.65s → #004174
  * - No CSS spinner (client rejected)
  * - Lottie check as logo settles (speed ~1.05)
  */

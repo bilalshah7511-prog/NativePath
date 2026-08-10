@@ -9,13 +9,13 @@
 :root {
   /* NativePath — nativepath.com */
   --ov-black: #111111;
-  --ov-blue: #004175; /* primary / announcement */
-  --ov-purple: #004175;
+  --ov-blue: #004174; /* primary / announcement */
+  --ov-purple: #004174;
   --ov-cream: #f6f0ea;
   --ov-sand: #e8e0d6;
   --ov-white: #ffffff;
   --ov-muted: rgba(17, 17, 17, 0.55);
-  --np-primary: #004175;
+  --np-primary: #004174;
   --np-secondary: #76b2df;
   --np-sky: #5eb3e4;
   --np-accent: #bf4800;
@@ -24,7 +24,7 @@
   --brand-display: var(--brand-font);
   --brand-body: var(--brand-font);
   --brand-accent: var(--np-primary);
-  --brand-cta-bg: #004175;
+  --brand-cta-bg: #004174;
   --brand-cta-fg: #ffffff;
   --brand-lime: var(--np-secondary);
 }
@@ -71,7 +71,7 @@ body {
 
 /* Match nativepath.com marketing-banner-bar (bg-primary) */
 .announcement-bar {
-  background: #004175 !important;
+  background: #004174 !important;
 }
 
 .announcement-bar__link {
@@ -114,10 +114,10 @@ body {
 }
 
 .add-to-cart-btn {
-  background: #004175 !important;
+  background: #004174 !important;
   color: #ffffff !important;
   border-radius: 0 !important;
-  border: 2px solid #004175 !important;
+  border: 2px solid #004174 !important;
   font-weight: 700;
   text-transform: uppercase !important;
   letter-spacing: 0.04em !important;
@@ -132,9 +132,9 @@ body {
 /* Drawer CTAs (not Guest/Member, not Pickup/Doorstep) */
 .checkout-cta {
   background: #ffffff !important;
-  color: #004175 !important;
+  color: #004174 !important;
   border-radius: 0 !important;
-  border: 2px solid #004175 !important;
+  border: 2px solid #004174 !important;
   font-weight: 700;
   text-transform: uppercase !important;
   letter-spacing: 0.04em !important;
@@ -148,7 +148,7 @@ body {
 
 .badge-pill,
 .badge {
-  background: #004175 !important;
+  background: #004174 !important;
   color: #fff !important;
   border-radius: 0 !important;
 }
@@ -286,7 +286,7 @@ html:has(.cart-drawer.is-open)::-webkit-scrollbar {
 
 .cart-drawer.is-checkout,
 .cart-drawer.is-closing {
-  background: #004175 !important;
+  background: #004174 !important;
   transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
 }
 
@@ -564,8 +564,8 @@ html:has(.cart-drawer.is-open)::-webkit-scrollbar {
 }
 
 .cart-drawer__count {
-  background: #004175 !important;
-  border: 2px solid #004175 !important;
+  background: #004174 !important;
+  border: 2px solid #004174 !important;
   color: #fff !important;
   font-family: var(--brand-font) !important;
   border-radius: 0 !important;
@@ -606,18 +606,25 @@ html:has(.cart-drawer.is-open)::-webkit-scrollbar {
 .total-sheet__promo-apply,
 .pdp-sheet__cta {
   background: #ffffff !important;
-  color: #004175 !important;
-  border: 2px solid #004175 !important;
+  color: #004174 !important;
+  border: 2px solid #004174 !important;
   border-radius: 0 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.04em !important;
 }
 
 .cart-drawer__checkout {
-  background: transparent !important;
+  background: #004174 !important;
+  color: #ffffff !important;
+  border: 2px solid #004174 !important;
 }
 
-.cart-drawer__checkout:not(:disabled):hover,
+.cart-drawer__checkout:not(:disabled):hover {
+  background: #004174 !important;
+  border-color: #004174 !important;
+  color: #ffffff !important;
+}
+
 .total-sheet__close:hover,
 .total-sheet__promo-apply:hover,
 .pdp-sheet__cta:hover {
@@ -824,7 +831,7 @@ html:has(.cart-drawer.is-open)::-webkit-scrollbar {
 }
 
 .verify-tab.is-active {
-  background: #004175 !important;
+  background: #004174 !important;
   color: #fff !important;
 }
 
@@ -1380,7 +1387,7 @@ html.safari-typing .checkout-flow--vv-lock {
   animation: none;
 }
 
-/* BG: white → NativePath primary #004175 */
+/* BG: white → NativePath primary #004174 */
 .cart-drawer .checkout-loader.is-bg-in {
   animation: checkoutBgShift 1.65s linear forwards;
 }
@@ -1406,7 +1413,7 @@ html.safari-typing .checkout-flow--vv-lock {
   width: auto !important;
   max-width: min(240px, 72vw) !important;
   object-fit: contain !important;
-  /* Logo is navy (#004175) — invert to white on navy animation bg */
+  /* Logo is navy (#004174) — invert to white on navy animation bg */
   filter: brightness(0) invert(1) !important;
 }
 
@@ -1495,7 +1502,7 @@ html.safari-typing .checkout-flow--vv-lock {
   }
 }
 
-/* White → NativePath navy (#004175) */
+/* White → NativePath navy (#004174) */
 @keyframes checkoutBgShift {
   0% {
     background-color: #ffffff;
@@ -1513,7 +1520,7 @@ html.safari-typing .checkout-flow--vv-lock {
     background-color: #1a5a8a;
   }
   100% {
-    background-color: #004175;
+    background-color: #004174;
   }
 }
 
@@ -2053,9 +2060,9 @@ button.total-sheet__close,
 .total-sheet__promo-apply,
 .pdp-sheet__cta {
   background: #ffffff !important;
-  border: 2px solid #004175 !important;
+  border: 2px solid #004174 !important;
   border-radius: 0 !important;
-  color: #004175 !important;
+  color: #004174 !important;
   height: 59px !important;
   min-height: 59px !important;
   max-height: 59px !important;
@@ -2073,10 +2080,10 @@ button.total-sheet__close,
 
 .cart-drawer__checkout,
 button.cart-drawer__checkout {
-  background: transparent !important;
-  border: 2px solid #004175 !important;
+  background: #004174 !important;
+  border: 2px solid #004174 !important;
   border-radius: 0 !important;
-  color: #004175 !important;
+  color: #ffffff !important;
   height: 59px !important; /* +5% from 56 */
   min-height: 59px !important;
   max-height: 59px !important;
@@ -2092,8 +2099,48 @@ button.cart-drawer__checkout {
   letter-spacing: 0.04em !important;
 }
 
+/* Outline secondary CTA stacked above checkout */
+.cart-drawer__back,
+button.cart-drawer__back {
+  width: calc(100% - 16px);
+  margin-left: 8px;
+  margin-right: 8px;
+  background: transparent !important;
+  border: 2px solid #004174 !important;
+  border-radius: 0 !important;
+  color: #004174 !important;
+  height: 59px !important;
+  min-height: 59px !important;
+  max-height: 59px !important;
+  padding: 0 18px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  line-height: 1 !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-family: var(--brand-font) !important;
+}
+
+.cart-drawer__back:hover,
+button.cart-drawer__back:hover {
+  background: #76b2df !important;
+  border-color: #76b2df !important;
+  color: #ffffff !important;
+}
+
 .cart-drawer__checkout:not(:disabled):hover,
-button.cart-drawer__checkout:not(:disabled):hover,
+button.cart-drawer__checkout:not(:disabled):hover {
+  background: #004174 !important;
+  border-color: #004174 !important;
+  color: #ffffff !important;
+}
+
 .checkout-cta:not(:disabled):hover,
 .checkout-flow .checkout-cta:not(:disabled):hover,
 .total-sheet__close:hover,
@@ -2106,8 +2153,8 @@ button.cart-drawer__checkout:not(:disabled):hover,
 
 /* PDP ATC stays filled navy */
 .add-to-cart-btn {
-  background: #004175 !important;
-  border: 2px solid #004175 !important;
+  background: #004174 !important;
+  border: 2px solid #004174 !important;
   color: #ffffff !important;
   border-radius: 0 !important;
 }
@@ -2119,7 +2166,7 @@ button.cart-drawer__checkout:not(:disabled):hover,
 }
 
 .verify-tab.is-active {
-  background: #004175 !important;
+  background: #004174 !important;
   color: #ffffff !important;
 }
 
@@ -2152,10 +2199,10 @@ button.cart-drawer__checkout:not(:disabled):hover,
   min-width: 72px;
   height: 44px;
   padding: 0 12px;
-  border: 1px solid #004175;
+  border: 1px solid #004174;
   border-radius: 0;
   background: #fff;
-  color: #004175;
+  color: #004174;
   font-family: var(--brand-font);
   font-size: 13px;
   font-weight: 700;
@@ -2163,7 +2210,7 @@ button.cart-drawer__checkout:not(:disabled):hover,
 }
 
 .size-select__btn.is-active {
-  background: #004175;
+  background: #004174;
   color: #fff;
 }
 
@@ -2171,9 +2218,9 @@ button.cart-drawer__checkout:not(:disabled):hover,
 
 .cart-drawer__checkout,
 button.cart-drawer__checkout {
-  background: transparent !important;
-  border: 2px solid #004175 !important;
-  color: #004175 !important;
+  background: #004174 !important;
+  border: 2px solid #004174 !important;
+  color: #ffffff !important;
   height: 59px !important;
   min-height: 59px !important;
   max-height: 59px !important;
@@ -2181,6 +2228,50 @@ button.cart-drawer__checkout {
 
 .cart-drawer__checkout:not(:disabled):hover,
 button.cart-drawer__checkout:not(:disabled):hover {
+  background: #004174 !important;
+  border-color: #004174 !important;
+  color: #ffffff !important;
+}
+
+/* Final: fill checkout + transparent back, same width */
+.cart-drawer__checkout-panel .cart-drawer__checkout,
+.cart-drawer__checkout-panel button.cart-drawer__checkout,
+.cart-drawer__checkout-panel .cart-drawer__back,
+.cart-drawer__checkout-panel button.cart-drawer__back {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: calc(100% - 16px) !important;
+  max-width: calc(100% - 16px) !important;
+  margin-left: 8px !important;
+  margin-right: 8px !important;
+  box-sizing: border-box !important;
+}
+
+.cart-drawer__checkout-panel .cart-drawer__checkout,
+.cart-drawer__checkout-panel button.cart-drawer__checkout {
+  background: #004174 !important;
+  border: 2px solid #004174 !important;
+  color: #ffffff !important;
+}
+
+.cart-drawer__checkout-panel .cart-drawer__checkout:not(:disabled):hover,
+.cart-drawer__checkout-panel button.cart-drawer__checkout:not(:disabled):hover {
+  background: #004174 !important;
+  border-color: #004174 !important;
+  color: #ffffff !important;
+}
+
+.cart-drawer__checkout-panel .cart-drawer__back,
+.cart-drawer__checkout-panel button.cart-drawer__back {
+  background: transparent !important;
+  border: 2px solid #004174 !important;
+  color: #004174 !important;
+  margin-bottom: 10px !important;
+}
+
+.cart-drawer__checkout-panel .cart-drawer__back:hover,
+.cart-drawer__checkout-panel button.cart-drawer__back:hover {
   background: #76b2df !important;
   border-color: #76b2df !important;
   color: #ffffff !important;
@@ -2217,4 +2308,16 @@ button.cart-drawer__checkout,
   border: none !important;
   box-shadow: none !important;
   outline: none !important;
+}
+
+/* Back to shopping — same width as CONTINUE TO CHECKOUT */
+.cart-drawer__checkout-panel .cart-drawer__back,
+.cart-drawer__checkout-panel button.cart-drawer__back,
+.cart-drawer__checkout-panel .cart-drawer__checkout,
+.cart-drawer__checkout-panel button.cart-drawer__checkout {
+  width: calc(100% - 16px) !important;
+  max-width: calc(100% - 16px) !important;
+  margin-left: 8px !important;
+  margin-right: 8px !important;
+  box-sizing: border-box !important;
 }
