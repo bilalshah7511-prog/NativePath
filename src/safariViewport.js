@@ -8,6 +8,11 @@ export function isCompactViewport() {
   return typeof window !== 'undefined' && window.matchMedia('(max-width: 1024px)').matches;
 }
 
+/** Phones only — iPad/tablet use CSS top/bottom stretch (Tipsy Elves parity). */
+export function isPhoneViewport() {
+  return typeof window !== 'undefined' && window.matchMedia('(max-width: 500px)').matches;
+}
+
 export function isTypingInside(root) {
   if (!root) return false;
   const active = document.activeElement;

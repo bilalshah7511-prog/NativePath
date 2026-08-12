@@ -1639,8 +1639,8 @@ ul, ol {
     flex: 0 0 auto !important;
     max-height: none !important;
     overflow: visible !important;
-    /* Reserve space so steps aren't hidden behind absolute panel */
-    padding-bottom: 128px !important;
+    /* Native Path: Back + Continue — taller than single-CTA brands */
+    padding-bottom: 220px !important;
   }
 
   .cart-drawer__footer-steps {
@@ -1649,8 +1649,7 @@ ul, ol {
   }
 
   .cart-drawer__footer .checkout-row {
-    padding-top: 4px !important;
-    padding-bottom: 4px !important;
+    padding: 8px 20px !important;
   }
 
   .cart-drawer__footer .checkout-row__title {
@@ -1671,23 +1670,31 @@ ul, ol {
     z-index: 3 !important;
     flex: none !important;
     width: 100% !important;
-    background: #ffffff !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    background: #f6f0ea !important;
     padding: 4px 12px 16px !important;
     box-shadow: none !important;
     border-top: none !important;
   }
 
   .cart-drawer__checkout-panel .checkout-row--total {
-    padding: 8px !important;
-    margin-bottom: 2px !important;
+    padding: 10px 8px !important;
+    margin-bottom: 4px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
   }
 
   .cart-drawer__checkout {
-    display: block !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     visibility: visible !important;
     opacity: 1 !important;
-    min-height: 48px !important;
-    padding: 14px 18px !important;
+    min-height: 59px !important;
+    max-height: 59px !important;
+    height: 59px !important;
+    padding: 0 18px !important;
     margin-bottom: 0 !important;
   }
 
@@ -1695,13 +1702,13 @@ ul, ol {
   .checkout-flow--shipping,
   .checkout-flow--verify {
     height: fit-content !important;
-    max-height: min(92%, calc(100% - 32px)) !important;
+    max-height: min(88%, 520px) !important;
   }
 
   .checkout-flow--payment .checkout-sheet--pinned,
   .checkout-flow--shipping .checkout-sheet--pinned,
   .checkout-flow--verify .checkout-sheet--pinned {
-    max-height: min(92%, calc(100% - 32px)) !important;
+    max-height: min(88%, 520px) !important;
   }
 }
 

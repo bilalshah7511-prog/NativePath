@@ -5,6 +5,7 @@ import {
   clearDrawerViewportLock,
   clearSheetViewportLock,
   isCompactViewport,
+  isPhoneViewport,
   isTypingInside,
   pinDeliveryInDrawer,
   publishViewportCssVars,
@@ -35,7 +36,8 @@ export function useSafariDrawerLock(drawerRef, active) {
     }
 
     function lockToVisualViewport() {
-      if (!active || !isCompactViewport()) {
+      // iPad / tablet: do not pin to visualViewport — keep full-height side drawer
+      if (!active || !isPhoneViewport()) {
         clearLock();
         return;
       }
